@@ -1,0 +1,4 @@
+2026-06-01 11:43:34,763 [INFO] Sending Order Request to Binance Testnet: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 11:43:37,625 [ERROR] Binance API Error (Status 401): {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-01 11:45:13,290 [INFO] Sending Order Request to Binance Testnet: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 11:45:15,026 [ERROR] Binance API Error (Status 401): {'code': -2014, 'msg': 'API-key format invalid.'}
